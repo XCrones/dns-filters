@@ -1,0 +1,66 @@
+
+! Title: Web Analytics & User Tracking
+! Description: Blocks web analytics and behavioral tracking services
+! Homepage: https://github.com/XCrones/dns-filters
+! Format: AdGuard DNS filter
+!
+! Sources: AdBlock test results
+! Last updated: 2026-12-07
+
+! =========================================
+! GOOGLE ANALYTICS
+! =========================================
+
+||analytics.google.com^
+||click.googleanalytics.com^
+||google-analytics.com^
+||ssl.google-analytics.com^
+
+! =========================================
+! HOTJAR
+! =========================================
+
+||adm.hotjar.com^
+||identify.hotjar.com^
+||insights.hotjar.com^
+||script.hotjar.com^
+||surveys.hotjar.com^
+||events.hotjar.io^
+
+! =========================================
+! MOUSEFLOW
+! =========================================
+
+||mouseflow.com^
+||cdn.mouseflow.com^
+||o2.mouseflow.com^
+||gtm.mouseflow.com^
+||api.mouseflow.com^
+||tools.mouseflow.com^
+
+! =========================================
+! FRESHMARKETER
+! =========================================
+
+||freshmarketer.com^
+||claritybt.freshmarketer.com^
+||fwtracks.freshmarketer.com^
+
+! =========================================
+! LUCKY ORANGE
+! =========================================
+
+||luckyorange.com^
+||api.luckyorange.com^
+||realtime.luckyorange.com^
+||cdn.luckyorange.com^
+||w1.luckyorange.com^
+||upload.luckyorange.net^
+||cs.luckyorange.net^
+||settings.luckyorange.net^
+
+! =========================================
+! WORDPRESS STATS
+! =========================================
+
+||stats.wp.com^
