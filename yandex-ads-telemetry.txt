@@ -1,0 +1,62 @@
+
+! Title: Yandex Ads & Telemetry
+! Version: 1.0
+! Sources:
+! https://github.com/v2fly/domain-list-community/blob/master/data/yandex
+! Custom additions from AdBlock test
+!
+! Categories:
+! Advertising, analytics, telemetry, tracking
+
+! =========================================
+! ADVERTISING
+! =========================================
+
+||adfox.ru^
+||adfox.yandex.ru^
+||admetrica.ru^
+||ads.yandex^
+||ads.yandex.ru^
+||ads.yandex.com^
+||adv.yandex.com^
+||adv.yandex.ru^
+||an.yandex.ru^
+||bs.yandex.ru^
+||adfstat.yandex.ru^
+||adsdk.yandex.ru^
+||amc.yandex.ru^
+||informer.yandex.ru^
+||pixel.yandex.com^
+||offerwall.yandex.net^
+||yads.tech^
+
+! =========================================
+! ANALYTICS AND TELEMETRY
+! =========================================
+
+||appmetrica.yandex.com^
+||appmetrica.yandex.net^
+||appmetrica.yandex.ru^
+||counter.yandex.ru^
+||mc.yandex.ru^
+||mc.yandex.com^
+||mc.yandex.net^
+||metrika.yandex.com^
+||metrika.yandex.net^
+||metrika.yandex.ru^
+||webvisor.com^
+||webvisor.org^
+||yandex-metrica.ru^
+||yandexmetrica.com^
+||analytics.mobile.yandex.net^
+||log.strm.yandex.ru^
+||extmaps-api.yandex.net^
+
+! =========================================
+! TRACKING AND AD REDIRECTION
+! =========================================
+
+||clck.yandex.ru^
+||clck.yandex.com^
+||clck.yandex.net^
+||report.ap.yandex-net.ru^
