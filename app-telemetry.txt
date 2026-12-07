@@ -1,0 +1,35 @@
+
+! Title: App Advertising & Telemetry
+! Description: Blocks application advertising and telemetry endpoints
+! Homepage: https://github.com/XCrones/dns-filters
+! Format: AdGuard DNS filter
+!
+! Sources: AdBlock test results
+! Last updated: 2026-12-07
+
+! =========================================
+! UNITY ADS
+! =========================================
+
+||auction.unityads.unity3d.com^
+||webview.unityads.unity3d.com^
+||adserver.unityads.unity3d.com^
+
+! =========================================
+! YAHOO ADVERTISING
+! =========================================
+
+||ads.yahoo.com^
+||partnerads.ysm.yahoo.com^
+||adtech.yahooinc.com^
+
+! =========================================
+! YAHOO ANALYTICS
+! =========================================
+
+||analytics.yahoo.com^
+||geo.yahoo.com^
+||udc.yahoo.com^
+||analytics.query.yahoo.com^
+||log.fc.yahoo.com^
+||udcm.yahoo.com^
