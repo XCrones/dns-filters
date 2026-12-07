@@ -1,0 +1,62 @@
+
+! Title: Social Networks Ads & Tracking
+! Description: Blocks social network advertising and tracking endpoints
+! Homepage: https://github.com/XCrones/dns-filters
+! Format: AdGuard DNS filter
+!
+! Sources: AdBlock test results
+! Last updated: 2026-12-07
+
+! =========================================
+! FACEBOOK
+! =========================================
+
+||pixel.facebook.com^
+||an.facebook.com^
+
+! =========================================
+! X / TWITTER
+! =========================================
+
+||static.ads-twitter.com^
+||ads-api.twitter.com^
+
+! =========================================
+! LINKEDIN
+! =========================================
+
+||ads.linkedin.com^
+||analytics.pointdrive.linkedin.com^
+
+! =========================================
+! PINTEREST
+! =========================================
+
+||ads.pinterest.com^
+||log.pinterest.com^
+||analytics.pinterest.com^
+||trk.pinterest.com^
+
+! =========================================
+! REDDIT
+! =========================================
+
+||events.reddit.com^
+||events.redditmedia.com^
+
+! =========================================
+! YOUTUBE
+! =========================================
+
+||ads.youtube.com^
+
+! =========================================
+! TIKTOK
+! =========================================
+
+||analytics.tiktok.com^
+||analytics-sg.tiktok.com^
+||log.byteoversea.com^
+||ads-sg.tiktok.com^
+||business-api.tiktok.com^
+||ads-api.tiktok.com^
